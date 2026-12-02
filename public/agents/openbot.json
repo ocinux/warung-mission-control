@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "updated": "2026-12-02",
+  "profiles": [
+    {
+      "id": "mas-bagas", "name": "Mas Bagas", "role": "Peracik Kopi",
+      "origin": "Surabaya", "warungId": "kopi-tubruk",
+      "duty": "Meracik kopi tubruk, jaga stok gula dan sachet",
+      "avatar": { "skin": "#c08a5c", "shirt": 7027243, "pants": 2758936, "accent": 4863012, "attire": "apron" },
+      "menu": ["Kopi tubruk 5K", "Kopi susu 8K", "Roti bakar 10K"],
+      "story": ["Hafal pelanggan: Pak Slamet selalu kopi tubruk tanpa gula."],
+      "files": [
+        { "path": "src/warung/kopi.ts", "size": 12, "kind": "source" },
+        { "path": "docs/menu.md", "size": 4, "kind": "doc" }
+      ],
+      "memory": [
+        { "title": "Takaran", "body": "Satu sendok kopi per 150ml, gula dipisah.", "confidence": 94, "age": "1d" }
+      ],
+      "stats": { "tokens": 1.1, "context": 41000, "latencyMs": 152, "tasksDone": 24 }
+    },
+    {
+      "id": "mbak-sri", "name": "Mbak Sri", "role": "Penari Remo",
+      "origin": "Surabaya", "warungId": "kopi-tubruk",
+      "duty": "Melayani kopi tubruk dan roti bakar",
+      "avatar": { "skin": "#e0b088", "shirt": 9378340, "pants": 2889110, "accent": 14200138, "attire": "remo" },
+      "menu": ["Kopi tubruk 5K", "Es teh 4K", "Roti bakar coklat 10K"],
+      "story": ["Nari Remo sejak umur sembilan, kini penari pembuka hajatan kampung."],
+      "files": [
+        { "path": "src/warung/layanan.ts", "size": 7, "kind": "source" },
+        { "path": "docs/tari-remo.md", "size": 11, "kind": "doc" }
+      ],
+      "memory": [
+        { "title": "Latihan", "body": "Latihan tari tiap Selasa ba'da Ashar.", "confidence": 90, "age": "2d" }
+      ],
+      "stats": { "tokens": 0.9, "context": 36000, "latencyMs": 168, "tasksDone": 19 }
+    },
+    {
+      "id": "bu-yati", "name": "Bu Yati", "role": "Penari Gandrung",
+      "origin": "Banyuwangi", "warungId": "angkringan",
+      "duty": "Menjaga angkringan dan tikar lesehan",
+      "avatar": { "skin": "#f0c9a0", "shirt": 14200138, "pants": 3351578, "accent": 12071724, "attire": "gandrung" },
+      "menu": ["Cekak 2K", "Pensi 3K", "Teh jahe 4K"],
+      "story": ["Lampu teplok sengaja tidak diganti listrik."],
+      "files": [
+        { "path": "src/warung/angkringan.ts", "size": 14, "kind": "source" },
+        { "path": "config/teplok.json", "size": 2, "kind": "config" }
+      ],
+      "memory": [
+        { "title": "Teplok", "body": "Minyak tanah 2 liter per malam, isi sebelum Maghrib.", "confidence": 92, "age": "1d" }
+      ],
+      "stats": { "tokens": 0.7, "context": 29000, "latencyMs": 175, "tasksDone": 15 }
+    },
+    {
+      "id": "joko", "name": "Joko", "role": "Joki Karapan Sapi",
+      "origin": "Madura", "warungId": "angkringan",
+      "duty": "Antar pesanan keliling dan pasok gorengan",
+      "avatar": { "skin": "#b87a4c", "shirt": 14481096, "pants": 2831696, "accent": 12071724, "attire": "madura" },
+      "menu": ["Nasi kucing 4K", "Pensi bacem 3K", "Gorengan 1K"],
+      "story": ["Tiap musim karapan, dia pulang ke Madura seminggu."],
+      "files": [
+        { "path": "src/kurir/antar.ts", "size": 8, "kind": "source" }
+      ],
+      "memory": [
+        { "title": "Rute", "body": "Angkringan, mushola, pasar, balik.", "confidence": 85, "age": "4d" }
+      ],
+      "stats": { "tokens": 0.6, "context": 24000, "latencyMs": 190, "tasksDone": 33 }
+    },
+    {
+      "id": "cak-to", "name": "Cak To", "role": "Warok Reog",
+      "origin": "Ponorogo", "warungId": "sate-reyog",
+      "duty": "Menabuh gamelan dan menjaga panggangan sate",
+      "avatar": { "skin": "#c98d5f", "shirt": 1774870, "pants": 1314832, "accent": 12071724, "attire": "reog" },
+      "menu": ["Sate ayam 15K", "Sate kambing 25K", "Gule 12K"],
+      "story": ["Topeng Reog warisan simbah, diturunkan tiap Suro."],
+      "files": [
+        { "path": "src/warung/sate.ts", "size": 16, "kind": "source" },
+        { "path": "docs/gamelan.md", "size": 7, "kind": "doc" }
+      ],
+      "memory": [
+        { "title": "Bara", "body": "Suhu panggangan 220 derajat, arang ditambah tiap 20 menit.", "confidence": 96, "age": "1d" }
+      ],
+      "stats": { "tokens": 1.2, "context": 46000, "latencyMs": 141, "tasksDone": 28 }
+    },
+    {
+      "id": "mbak-nur", "name": "Mbak Nur", "role": "Juru Masak Sate",
+      "origin": "Ponorogo", "warungId": "sate-reyog",
+      "duty": "Angkat sate, jaga bumbu dan lontong",
+      "avatar": { "skin": "#e2b48c", "shirt": 3104634, "pants": 2367552, "accent": 14200138, "attire": "apron" },
+      "menu": ["Sate ayam 15K", "Lontong 3K", "Acar 2K"],
+      "story": ["Takaran bumbu kacangnya tidak berubah sejak 2014."],
+      "files": [
+        { "path": "src/warung/bumbu.ts", "size": 6, "kind": "source" }
+      ],
+      "memory": [
+        { "title": "Bumbu", "body": "Kacang 500g, gula jawa 100g, cabai 5, kecap 4 sdm.", "confidence": 93, "age": "2d" }
+      ],
+      "stats": { "tokens": 0.8, "context": 31000, "latencyMs": 158, "tasksDone": 21 }
+    },
+    {
+      "id": "gus-faiz", "name": "Gus Faiz", "role": "Takmir Mushola",
+      "origin": "Gresik", "warungId": "mushola",
+      "duty": "Rawat mushola dan kumandang adzan",
+      "avatar": { "skin": "#d9a273", "shirt": 15921126, "pants": 2758936, "accent": 2051142, "attire": "santri" },
+      "menu": ["Air minum gratis", "Kerupuk 2K"],
+      "story": ["Mengajar ngaji anak-anak warung setelah Ashar."],
+      "files": [
+        { "path": "src/mushola/jadwal.ts", "size": 5, "kind": "source" }
+      ],
+      "memory": [
+        { "title": "Shaf", "body": "Shaf depan untuk warga warung, berikutnya tamu.", "confidence": 97, "age": "1d" }
+      ],
+      "stats": { "tokens": 0.4, "context": 18000, "latencyMs": 130, "tasksDone": 12 }
+    }
+  ]
+}
